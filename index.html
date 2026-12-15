@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nathan Dupan · nat_dzn — Graphiste sportif</title>
+  <meta name="description" content="Portfolio de Nathan Dupan (nat_dzn), graphiste sportif et étudiant en BUT MMI : affiches de match, visuels pour clubs et joueurs, motion, interfaces.">
+  <meta property="og:title" content="nat_dzn · Graphiste sportif">
+  <meta property="og:description" content="Affiches de match, visuels pour clubs et joueurs, motion et interfaces.">
+  <meta property="og:image" content="assets/img/md-bouygue-feyenoord.jpg">
+  <link rel="icon" href="assets/img/logo-nat-dzn.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <a class="brand" href="#accueil" aria-label="Accueil"><img src="assets/img/logo-nat-dzn.png" alt=""><span>nat_dzn</span></a>
+  <nav class="menu" aria-label="Navigation principale">
+    <a href="#recent">Récent</a>
+    <a href="#variantes">Variantes</a>
+    <a href="#archive">Archive</a>
+    <a href="#clients">Clients</a>
+    <a href="#au-dela">Au-delà</a>
+    <a href="#profil">Profil</a>
+  </nav>
+  <a class="cv-btn" href="assets/CV_Nathan_Dupan.pdf" target="_blank" rel="noopener">CV ↓</a>
+</header>
+
+<!-- ===== ACCUEIL : mur d'affiches ===== -->
+<section class="hero" id="accueil">
+  <div class="wall" id="wall" aria-hidden="true"></div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-in">
+    <p class="kicker"><span class="dot"></span> Graphiste sportif · Lyon → Nancy · BUT MMI</p>
+    <h1 class="hero-name">NAT<i>_</i>DZN</h1>
+    <p class="hero-line">Graphiste sportif <em>&amp; multimédia.</em></p>
+    <ul class="hero-stats">
+      <li><b data-count="100" data-suffix="+">100+</b><span>affiches commandées depuis la rentrée 2026</span></li>
+      <li><b>U15 → Pro</b><span>des jeunes en Régional aux joueuses de NWSL</span></li>
+      <li><b>4+</b><span>pays : France, Angleterre, États-Unis, Burundi</span></li>
+    </ul>
+    <a class="scroll" href="#recent">Voir les créations <i>↓</i></a>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+
+<!-- ===== RÉCENT ===== -->
+<section class="sec" id="recent">
+  <div class="sec-head">
+    <span class="eyebrow">01 — Dernières sorties</span>
+    <h2>Ce que j'ai fait <em>ce mois-ci</em></h2>
+    <p>Les dernières affiches sorties, avec l'idée derrière chacune.</p>
+  </div>
+  <div class="rail" id="rail"></div>
+</section>
+
+<!-- ===== VARIANTES : comparateurs ===== -->
+<section class="sec dark" id="variantes">
+  <div class="sec-head">
+    <span class="eyebrow">02 — Itérations</span>
+    <h2>Une affiche, <em>plusieurs versions</em></h2>
+    <p>Un visuel n'est jamais fini du premier coup. Je décline les couleurs, je bouge les éléments, je compare. Glisse la poignée pour comparer.</p>
+  </div>
+  <div class="cmp-grid">
+    <figure class="cmp wide" data-a="assets/img/n-parisfc-rouge.jpg" data-b="assets/img/n-parisfc-vert.jpg">
+      <div class="cmp-stage"><img class="a" alt="Paris FC, version rouge"><img class="b" alt="Paris FC, version verte"><span class="knob" tabindex="0" role="slider" aria-label="Comparer les deux versions" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></span></div>
+      <figcaption><b>Paris FC – Le Mans</b><span>Rouge à gauche, vert à droite · même composition, deux ambiances</span></figcaption>
+    </figure>
+    <figure class="cmp wide" data-a="assets/img/n-parisfc-vert.jpg" data-b="assets/img/n-parisfc-flou.jpg">
+      <div class="cmp-stage"><img class="a" alt="Paris FC, vert net"><img class="b" alt="Paris FC, vert flouté"><span class="knob" tabindex="0" role="slider" aria-label="Comparer net et flou" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></span></div>
+      <figcaption><b>Profondeur de champ</b><span>Vert net à gauche, arrière-plan flouté à droite</span></figcaption>
+    </figure>
+    <figure class="cmp" data-a="assets/img/n-match-bordeaux.jpg" data-b="assets/img/n-chennaiyin-ciel.jpg">
+      <div class="cmp-stage"><img class="a" alt="Chennaiyin – Churchill Brothers, version bordeaux"><img class="b" alt="Chennaiyin – Churchill Brothers, version ciel"><span class="knob" tabindex="0" role="slider" aria-label="Comparer les deux directions" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></span></div>
+      <figcaption><b>Même match, deux directions</b><span>Chennaiyin – Churchill Brothers · échiquier à gauche, ciel de Chennai à droite</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===== ARCHIVE ===== -->
+<section class="sec" id="archive">
+  <div class="sec-head">
+    <span class="eyebrow">03 — Archive</span>
+    <h2>Affiches <em>de match</em></h2>
+    <p>Clique pour agrandir, flèches du clavier pour naviguer.</p>
+  </div>
+  <h3 class="sub">Pour les joueurs <small id="count-j"></small><i>Format 1080 × 1920</i></h3>
+  <div class="masonry" id="grid-j"></div>
+  <h3 class="sub">Pour les clubs <small id="count-c"></small><i>Format 1512 × 2016</i></h3>
+  <div class="masonry" id="grid-c"></div>
+</section>
+
+<!-- ===== CLIENTS ===== -->
+<section class="sec dark" id="clients">
+  <div class="sec-head">
+    <span class="eyebrow">04 — Ils m'ont fait confiance</span>
+    <h2>Joueurs, clubs <em>et agences</em></h2>
+    <p>Des affiches commandées par des professionnels et par des jeunes qui montent, en France et à l'étranger.</p>
+  </div>
+  <div class="cl-groups" id="clients-list"></div>
+</section>
+
+<!-- ===== AU-DELÀ ===== -->
+<section class="sec" id="au-dela">
+  <div class="sec-head">
+    <span class="eyebrow">05 — Au-delà de l'affiche</span>
+    <h2>Interface, motion, <em>vidéo</em></h2>
+    <p>Mon travail ne s'arrête pas à l'affiche : maquettes et design system, animation, contenus vidéo pour les réseaux.</p>
+  </div>
+  <div class="trio">
+    <article class="panel">
+      <h3>Interfaces <small>Stage UX/UI · Socotec.io · mars 2026</small></h3>
+      <p>Design system et maquettes dans Figma, aux côtés d'un lead designer UX/UI. Composants, couleurs, variantes, puis intégration avec Vuetify.</p>
+      <div class="shots">
+        <button class="shot" data-lb="assets/img/stage-design-system.jpg" data-cap="Design system · Figma · stage Socotec.io"><img src="assets/img/stage-design-system.jpg" alt="Design system dans Figma"></button>
+        <button class="shot" data-lb="assets/img/stage-maquette.jpg" data-cap="Maquette d'écran · stage Socotec.io"><img src="assets/img/stage-maquette.jpg" alt="Maquette d'interface"></button>
+        <button class="shot" data-lb="assets/img/stage-wireframes.jpg" data-cap="Wireframes · stage Socotec.io"><img src="assets/img/stage-wireframes.jpg" alt="Wireframes"></button>
+      </div>
+    </article>
+    <article class="panel">
+      <h3>Motion &amp; 3D <small>After Effects · Blender</small></h3>
+      <p>Tracking et incrustations dans After Effects, graffiti sur un mur filmé, modélisation low poly sous Blender.</p>
+      <div class="vids">
+        <button class="vid" data-video="assets/vid/tp-graffiti-mur.mp4" data-cap="After Effects · graffiti sur mur filmé"><img src="assets/img/tp-graffiti.jpg" alt=""><i>▶</i><span>After Effects · graffiti</span></button>
+        <button class="vid" data-video="assets/vid/blender-low-poly.mp4" data-cap="Blender · modélisation low poly"><img src="assets/img/poster-blender-low-poly.jpg" alt=""><i>▶</i><span>Blender · low poly</span></button>
+        <button class="vid" data-video="assets/vid/motion-design.mp4" data-cap="Motion design"><img src="assets/img/poster-motion-design.jpg" alt=""><i>▶</i><span>Motion design</span></button>
+      </div>
+    </article>
+    <article class="panel">
+      <h3>Contenus vidéo <small>Formats verticaux · réseaux sociaux</small></h3>
+      <p>Des vidéos de process (« Make a design with me ») et des tutoriels courts, montés au format vertical.</p>
+      <div class="vids">
+        <button class="vid" data-video="assets/vid/design-with-me-2.mp4" data-cap="Make a design with me"><img src="assets/img/poster-design-with-me-2.jpg" alt=""><i>▶</i><span>Make a design with me</span></button>
+        <button class="vid" data-video="assets/vid/creer-un-site.mp4" data-cap="Créer un site web"><img src="assets/img/poster-creer-un-site.jpg" alt=""><i>▶</i><span>Créer un site web</span></button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== PROFIL ===== -->
+<section class="sec dark" id="profil">
+  <div class="sec-head">
+    <span class="eyebrow">06 — Profil</span>
+    <h2>Nathan Dupan, <em>étudiant et graphiste</em></h2>
+    <p>Étudiant en BUT MMI (parcours stratégie de communication numérique) à l'IUT Nancy-Charlemagne. Je fais du design sportif depuis octobre 2024.</p>
+  </div>
+  <div class="profil">
+    <div class="tl" id="timeline"></div>
+    <div class="tools">
+      <h3>Outils</h3>
+      <ul class="chips" id="tools"></ul>
+      <h3>Aussi</h3>
+      <ul class="chips light" id="skills"></ul>
+    </div>
+  </div>
+  <div class="ia ia-profil">
+    <div>
+      <span class="eyebrow">Mon usage de l'IA</span>
+      <h3>L'IA est un outil de mon atelier, <em>pas le designer.</em></h3>
+    </div>
+    <div class="ia-cols">
+      <p><b>Ce qu'elle fait.</b> Elle génère des fonds, des ciels, des villes, des ambiances lumineuses et des éléments de matière. J'écris les consignes, je teste, je retiens la meilleure piste (ChatGPT Images, Gemini).</p>
+      <p><b>Ce que je fais.</b> Direction artistique, détourage des joueurs, composition, lumière, typographie et retouche finale sous Photoshop. Je m'aide aussi d'un assistant IA pour monter mes vidéos de process et organiser mes contenus.</p>
+      <p><b>Pourquoi je le montre.</b> Parce que maîtriser ces outils fait partie du métier, et que ce qui fait la différence reste le regard : le choix, le cadrage, le rythme.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="foot-big">nat<b></b>dzn<u>.</u></div>
+  <div class="foot-row">
+    <span>© <span id="year">2026</span> Nathan Dupan</span>
+    <span class="links">
+      <a href="https://www.instagram.com/nat_dzn/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.behance.net/nathandupan1" target="_blank" rel="noopener">Behance</a>
+      <a href="https://www.linkedin.com/in/nathan-dupan-2b4194397/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:nathan.dupan4@etu.univ-lorraine.fr">Mail</a>
+    </span>
+  </div>
+  <p class="legal">Logos de clubs, de sélections et photographies de joueurs : propriété de leurs détenteurs. Les affiches sont des créations graphiques indépendantes (composition, fonds, typographie, direction artistique).</p>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Agrandissement" hidden>
+  <button class="lb-x" aria-label="Fermer">✕</button>
+  <button class="lb-n prev" aria-label="Précédent">‹</button>
+  <figure><img alt=""><video controls playsinline hidden></video><figcaption></figcaption></figure>
+  <button class="lb-n next" aria-label="Suivant">›</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

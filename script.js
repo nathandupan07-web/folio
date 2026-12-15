@@ -7,6 +7,7 @@ var P=[
  {f:"n-match-bordeaux.jpg",t:"Sebastian Gutierrez",s:"Chennaiyin – Churchill Brothers",g:"j"},
  {f:"n-chennaiyin-ciel.jpg",t:"Chennaiyin – Churchill Brothers",s:"Indian Super League · autre direction",g:"j"},
  {f:"n-derby-gris.jpg",t:"Derby",s:"ISL · Churchill Brothers – FC Goa",g:"j"},
+ {f:"md-dembele-havre-cerfa.jpg",t:"Malyk Dembélé",s:"Le Havre – Cerfa FC · Gambardella U19 · 32e de finale",g:"j"},
  {f:"n-gunet-coupe-cher.jpg",t:"Théo Gunet",s:"Coupe du Cher · 1/16 de finale",g:"j"},
  {f:"n-gunet-amboise.jpg",t:"Théo Gunet",s:"Saint-Doulchard – AC Amboise · Régional 2",g:"j"},
  {f:"n-gutierrez-v3.jpg",t:"Sebastian Gutierrez",s:"Kerala Blasters – Churchill Brothers",g:"j"},
@@ -73,6 +74,7 @@ tk.innerHTML=h+h;
 
 /* ---- récent ---- */
 var recent=[
+ {f:"md-dembele-havre-cerfa.jpg",d:"Décembre 2026",tx:"Gambardella U19 : le joueur dans une grotte face à la mer, la coupe en trophée, des reflets arc-en-ciel et un grand nom flou derrière lui.",nw:1},
  {f:"n-derby-bleu.jpg",d:"Décembre 2026",tx:"Un derby de l'Indian Super League sous la pluie, avec la manette de jeu en bas de l'affiche et le score en direct en haut.",nw:1},
  {f:"n-match-bordeaux.jpg",d:"Décembre 2026",tx:"Un échiquier géant devant un palais indien : le match comme une partie, en bordeaux et blanc.",nw:1},
  {f:"n-parisfc-rouge.jpg",d:"Décembre 2026",tx:"Un enfant sur les épaules de son père dans le stade. Décliné en rouge, en vert et en vert flouté.",nw:1},
